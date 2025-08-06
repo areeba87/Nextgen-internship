@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQs - Areeba's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .faq-container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .faq-item {
+      background-color: #f1f1f1;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      padding: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .faq-item:hover {
+      background-color: #e0e0e0;
+    }
+
+    .faq-question {
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease, padding 0.3s;
+      padding-left: 0;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 200px;
+      padding-left: 1rem;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header><h1>FAQs</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+
+  <main>
+    <div class="faq-container">
+      <div class="faq-item">
+        <div class="faq-question">1. What technologies do you use?</div>
+        <div class="faq-answer">I use HTML, CSS, JavaScript, React, and C++. I also work with Canva and Figma for design tasks.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">2. What was your eCommerce internship project?</div>
+        <div class="faq-answer">I created a responsive eCommerce site using HTML, CSS, and JavaScript with category and product pages.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">3. What tools do you use for poster design?</div>
+        <div class="faq-answer">I use Canva for simple and effective poster design during my graphic design internship.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">4. What is the Touchless Doorbell project?</div>
+        <div class="faq-answer">It’s a physics-based tech project using IR sensors to activate a buzzer without touch.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">5. Are you open for collaboration or freelance?</div>
+        <div class="faq-answer">Yes! I'm always excited to collaborate and build real-world projects.</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>&copy; 2025 Areeba Shafqat</footer>
+
+  <script>
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+
+</body>
+</html>

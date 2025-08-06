@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Custom Layout Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+
+    .container {
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+      grid-template-columns: 1fr 3fr;
+      min-height: 100vh;
+    }
+
+    header {
+      grid-area: header;
+      background-color: #333;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    aside {
+      grid-area: sidebar;
+      background-color: #f4f4f4;
+      padding: 1rem;
+    }
+
+    main {
+      grid-area: main;
+      padding: 1rem;
+    }
+
+    .card {
+      background-color: #e3e3e3;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 8px;
+    }
+
+    footer {
+      grid-area: footer;
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        grid-template-areas:
+          "header"
+          "main"
+          "sidebar"
+          "footer";
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header><h1>My Layout Page</h1></header>
+    <aside>
+      <h2>Sidebar</h2>
+      <p>Useful links or info here.</p>
+    </aside>
+    <main>
+      <div class="card">
+        <h2>Card 1</h2>
+        <p>This is a content card.</p>
+      </div>
+      <div class="card">
+        <h2>Card 2</h2>
+        <p>This is another content card.</p>
+      </div>
+      <div class="card">
+        <h2>Card 3</h2>
+        <p>Yet another content box.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
